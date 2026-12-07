@@ -1,10 +1,11 @@
-// 彩彩's palette
+// Dark palette (based on 彩彩's light one: same roles, darker surfaces, lighter text)
 export const COLOR = {
-  bg: 0xfaf6ef, boardBg: 0xffffff, givenBg: 0xf3efe6,
-  lineThin: 0xc9c2b4, lineThick: 0x3a3631,
-  selected: 0xffd966, related: 0xfff1c9, sameNumber: 0xbfe0ff,
-  given: 0x2b2926, user: 0x2f6fd6, note: 0x7a746a,
-  errorText: 0xd93a3a, errorBg: 0xffd9d9, win: 0x4caf6a,
+  bg: 0x121212, boardBg: 0x1e1e1e, givenBg: 0x292929,
+  lineThin: 0x3a3a3a, lineThick: 0xb8b8b8,
+  selected: 0x6b5313, related: 0x2f2b1c, sameNumber: 0x1f3a5c,
+  given: 0xf2f2f2, user: 0x82b6ff, note: 0xa0a0a0,
+  errorText: 0xff6b6b, errorBg: 0x4a1f1f, win: 0x5cc97a,
+  overlay: 0x000000, card: 0x262626, onAccent: 0x0e1a12,
 };
 export const FONT = '"Microsoft JhengHei", "PingFang TC", "Noto Sans TC", Arial, sans-serif';
 

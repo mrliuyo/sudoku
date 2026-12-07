@@ -174,8 +174,8 @@ export class SudokuApp {
     this.endAt = Date.now();
     this.sel = -1;
     this.render();
-    const bg = new Graphics().rect(0, 0, N, N).fill({ color: 0x000000, alpha: 0.45 });
-    const card = new Graphics().roundRect(N / 2 - 200, N / 2 - 140, 400, 280, 16).fill(0xffffff);
+    const bg = new Graphics().rect(0, 0, N, N).fill({ color: COLOR.overlay, alpha: 0.6 });
+    const card = new Graphics().roundRect(N / 2 - 200, N / 2 - 140, 400, 280, 16).fill(COLOR.card).stroke({ width: 1, color: COLOR.lineThin });
     const title = new Text({ text: '完成！', style: { fontSize: 48, fontWeight: '700', fill: COLOR.win, fontFamily: FONT } });
     title.anchor.set(0.5); title.position.set(N / 2, N / 2 - 70);
     const info = new Text({
@@ -185,7 +185,7 @@ export class SudokuApp {
     info.anchor.set(0.5); info.position.set(N / 2, N / 2 + 10);
     const again = new Container();
     const ab = new Graphics().roundRect(-80, -26, 160, 52, 12).fill(COLOR.win);
-    const at = new Text({ text: '再來一局', style: { fontSize: 22, fill: 0xffffff, fontFamily: FONT } });
+    const at = new Text({ text: '再來一局', style: { fontSize: 22, fontWeight: '700', fill: COLOR.onAccent, fontFamily: FONT } });
     at.anchor.set(0.5);
     again.addChild(ab, at);
     again.position.set(N / 2, N / 2 + 92);
