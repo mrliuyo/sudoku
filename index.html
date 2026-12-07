@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數獨</title>
+<style>
+  body{margin:0;background:#faf6ef;color:#2b2926;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}
+  #app{max-width:540px;margin:16px auto;padding:0 8px}
+  h1{font-size:22px;margin:0 0 10px}
+  /* !important: Pixi's autoDensity writes a fixed pixel width inline */
+  #app canvas{display:block;width:100% !important;height:auto !important;aspect-ratio:1;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.08);touch-action:manipulation}
+  .bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .bar button,.bar select{font:inherit;font-size:15px;padding:8px 12px;border-radius:8px;border:1px solid #c9c2b4;background:#fff;color:inherit;cursor:pointer}
+  .bar button:disabled{opacity:.35;cursor:default}
+  .bar button.on{background:#ffd966;border-color:#e0b840}
+  .pad{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:10px}
+  .pad button{font:inherit;font-weight:700;font-size:18px;padding:10px 0;border-radius:8px;border:1px solid #c9c2b4;background:#fff;color:inherit;cursor:pointer}
+  .pad button:disabled{opacity:.35;cursor:default}
+  .help{font-size:13px;color:#7a746a;margin-top:10px;line-height:1.6}
+</style>
+</head>
+<body>
+<div id="app"><h1>數獨</h1></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
