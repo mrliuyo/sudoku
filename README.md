@@ -2,6 +2,10 @@
 
 由「我的 AI Team」遊戲開發部（小卡、豆豆、彩彩、抓抓）設計，實際跑過測試後完成。
 
+**線上玩：** https://mrliuyo.github.io/sudoku/
+
+每次推到 `main`，GitHub Actions 會自動檢查、測試、打包並更新網站。
+
 ## 執行
 
 需要 Node.js 18 以上。
